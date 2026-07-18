@@ -14,7 +14,7 @@ Enter transaction details (type, amount, sender/receiver balances before and aft
 - pandas
 
 ## Dataset
-[PaySim synthetic financial dataset](https://www.kaggle.com/datasets/ealaxi/paysim1) — download separately from Kaggle if you want to run the training notebook yourself.
+[Fraud Detection Dataset](https://www.kaggle.com/datasets/amanalisiddiqui/fraud-detection-dataset?resource=download) — download separately from Kaggle if you want to run the training notebook yourself.
 
 ## Run it locally
 ```bash
