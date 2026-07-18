@@ -23,8 +23,6 @@ Enter transaction details (type, amount, sender/receiver balances before and aft
 - Model: Logistic Regression with `class_weight="balanced"` to handle the heavy class imbalance
 - Exported the full pipeline with `joblib` and served predictions through a Streamlit form
 
-## Credit
-Built by following [Fraud Detection Using Machine Learning – Full Python Data Science Project](https://www.youtube.com/watch?v=4Od5_z28iIE) as a tutorial. I coded along, trained the model on my own machine, and independently handled deployment to Streamlit Community Cloud and GitHub.
 
 ## Run it locally
 ```bash
